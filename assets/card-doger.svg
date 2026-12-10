@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" role="img" aria-label="doger: a compiled systems programming language with Turkish keywords, built from scratch. In progress.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" role="img" aria-label="Doger: a compiled systems programming language with Turkish keywords, built from scratch. In progress.">
   <defs>
     <radialGradient id="isik" cx="0.15" cy="0" r="0.9">
       <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.28"/>
@@ -13,7 +13,7 @@
       M 497.13 368.03 A 132 132 0 1 0 629.56 525.28 A 108 108 0 1 1 497.13 368.03 Z
       M 562 394 L 574.9 434.2 L 617.2 434.1 L 582.9 458.8 L 596.1 498.9 L 562 474 L 527.9 498.9 L 541.1 458.8 L 506.8 434.1 L 549.1 434.2 Z"/>
   </g>
-  <text x="100" y="66" font-family="'Segoe UI', Inter, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF">doger</text>
+  <text x="100" y="66" font-family="'Segoe UI', Inter, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF">Doger</text>
   <g font-family="'Segoe UI', Inter, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#C9C2DD">
     <text x="32" y="136">A compiled systems programming</text>
     <text x="32" y="160">language with Turkish keywords,</text>
