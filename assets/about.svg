@@ -16,17 +16,17 @@
   <circle cx="30" cy="24" r="6" fill="#FB7185"/>
   <circle cx="52" cy="24" r="6" fill="#F87171"/>
   <circle cx="74" cy="24" r="6" fill="#EF4444"/>
-  <text x="600" y="29" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="14" fill="#9B737C">excez@ayranos: ~</text>
+  <text x="600" y="29" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="14" fill="#9B737C">yunus@ayranos: ~</text>
   <g font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="17">
-    <text x="40" y="96"><tspan fill="#FB7185">excez</tspan><tspan fill="#9B737C">@</tspan><tspan fill="#EF4444">ayranos</tspan><tspan fill="#F87171"> ~ </tspan><tspan fill="#9B737C">$ </tspan><tspan fill="#FFF1F2">whoami</tspan></text>
+    <text x="40" y="96"><tspan fill="#FB7185">yunus</tspan><tspan fill="#9B737C">@</tspan><tspan fill="#EF4444">ayranos</tspan><tspan fill="#F87171"> ~ </tspan><tspan fill="#9B737C">$ </tspan><tspan fill="#FFF1F2">whoami</tspan></text>
     <text x="40" y="128" fill="#E7C5CC">Yunus Emre Döğer, studying Network Systems &amp; Routing</text>
-    <text x="40" y="160"><tspan fill="#FB7185">excez</tspan><tspan fill="#9B737C">@</tspan><tspan fill="#EF4444">ayranos</tspan><tspan fill="#F87171"> ~ </tspan><tspan fill="#9B737C">$ </tspan><tspan fill="#FFF1F2">cat interests.txt</tspan></text>
+    <text x="40" y="160"><tspan fill="#FB7185">yunus</tspan><tspan fill="#9B737C">@</tspan><tspan fill="#EF4444">ayranos</tspan><tspan fill="#F87171"> ~ </tspan><tspan fill="#9B737C">$ </tspan><tspan fill="#FFF1F2">cat interests.txt</tspan></text>
     <text x="40" y="192" fill="#E7C5CC">networks · linux systems · server infrastructure · building things from scratch</text>
-    <text x="40" y="224"><tspan fill="#FB7185">excez</tspan><tspan fill="#9B737C">@</tspan><tspan fill="#EF4444">ayranos</tspan><tspan fill="#F87171"> ~ </tspan><tspan fill="#9B737C">$ </tspan><tspan fill="#FFF1F2">ls ~/stack</tspan></text>
+    <text x="40" y="224"><tspan fill="#FB7185">yunus</tspan><tspan fill="#9B737C">@</tspan><tspan fill="#EF4444">ayranos</tspan><tspan fill="#F87171"> ~ </tspan><tspan fill="#9B737C">$ </tspan><tspan fill="#FFF1F2">ls ~/stack</tspan></text>
     <text y="256"><tspan x="40" fill="#F87171">rust</tspan><tspan x="102.8" fill="#EF4444">c</tspan><tspan x="135.0" fill="#FDA4AF">c#</tspan><tspan x="177.4" fill="#EF4444">lua</tspan><tspan x="230.0" fill="#FB7185">gtk4</tspan><tspan x="292.8" fill="#FB7185">pipewire</tspan><tspan x="396.4" fill="#FDA4AF">llvm</tspan><tspan x="459.2" fill="#EF4444">arch</tspan></text>
-    <text x="40" y="288"><tspan fill="#FB7185">excez</tspan><tspan fill="#9B737C">@</tspan><tspan fill="#EF4444">ayranos</tspan><tspan fill="#F87171"> ~ </tspan><tspan fill="#9B737C">$ </tspan><tspan fill="#FFF1F2">echo $LANG</tspan></text>
+    <text x="40" y="288"><tspan fill="#FB7185">yunus</tspan><tspan fill="#9B737C">@</tspan><tspan fill="#EF4444">ayranos</tspan><tspan fill="#F87171"> ~ </tspan><tspan fill="#9B737C">$ </tspan><tspan fill="#FFF1F2">echo $LANG</tspan></text>
     <text x="40" y="320" fill="#E7C5CC">Türkçe (native) · English (advanced)</text>
-    <text x="40" y="352"><tspan fill="#FB7185">excez</tspan><tspan fill="#9B737C">@</tspan><tspan fill="#EF4444">ayranos</tspan><tspan fill="#F87171"> ~ </tspan><tspan fill="#9B737C">$ </tspan></text>
+    <text x="40" y="352"><tspan fill="#FB7185">yunus</tspan><tspan fill="#9B737C">@</tspan><tspan fill="#EF4444">ayranos</tspan><tspan fill="#F87171"> ~ </tspan><tspan fill="#9B737C">$ </tspan></text>
     <rect class="imlec" x="224" y="335" width="10" height="21" fill="#FDA4AF"/>
   </g>
 </svg>
