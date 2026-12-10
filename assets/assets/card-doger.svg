@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" role="img" aria-label="Doger: a compiled systems programming language with Turkish keywords, built from scratch. In progress.">
+  <defs>
+    <radialGradient id="isik" cx="0.15" cy="0" r="0.9">
+      <stop offset="0" stop-color="#E11D48" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#E11D48" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="398" height="258" rx="18" fill="#12080C" stroke="#E11D48" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="1" y="1" width="398" height="258" rx="18" fill="url(#isik)"/>
+  <rect x="32" y="30" width="52" height="52" rx="14" fill="#E11D48" fill-opacity="0.16"/>
+  <g transform="translate(41 39) scale(0.085) translate(-300 -300)">
+    <path fill="#FDA4AF" fill-rule="evenodd" d="M 303 300 L 500 300 A 200 200 0 0 1 500 700 L 303 700 Z
+      M 497.13 368.03 A 132 132 0 1 0 629.56 525.28 A 108 108 0 1 1 497.13 368.03 Z
+      M 562 394 L 574.9 434.2 L 617.2 434.1 L 582.9 458.8 L 596.1 498.9 L 562 474 L 527.9 498.9 L 541.1 458.8 L 506.8 434.1 L 549.1 434.2 Z"/>
+  </g>
+  <text x="100" y="66" font-family="'Segoe UI', Inter, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF">Doger</text>
+  <g font-family="'Segoe UI', Inter, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#E8C5CC">
+    <text x="32" y="136">A compiled systems programming</text>
+    <text x="32" y="160">language with Turkish keywords,</text>
+    <text x="32" y="184">built from scratch. In progress.</text>
+  </g>
+  <rect x="32" y="204" width="90" height="30" rx="15" fill="#E11D48" fill-opacity="0.12" stroke="#E11D48" stroke-opacity="0.55"/><text x="46" y="224" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" fill="#E11D48">compiler</text>
+    <rect x="132" y="204" width="59" height="30" rx="15" fill="#E11D48" fill-opacity="0.12" stroke="#E11D48" stroke-opacity="0.55"/><text x="146" y="224" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" fill="#E11D48">llvm</text>
+    <rect x="202" y="204" width="51" height="30" rx="15" fill="#E11D48" fill-opacity="0.12" stroke="#E11D48" stroke-opacity="0.55"/><text x="216" y="224" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" fill="#E11D48">wip</text>
+</svg>
