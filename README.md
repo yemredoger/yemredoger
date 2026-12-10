@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/Excez0/yumic-server"><img src="assets/card-yumic.svg" alt="YuMic: turns your phone into a wireless microphone on Linux" width="32%"/></a>
   <a href="https://github.com/Excez0/ayranos-packages"><img src="assets/card-ayranos.svg" alt="AyranOS: an Arch Linux based desktop distribution" width="32%"/></a>
-  <img src="assets/card-doger.svg" alt="doger: a compiled systems programming language with Turkish keywords" width="32%"/>
+  <img src="assets/card-doger.svg" alt="Doger: a compiled systems programming language with Turkish keywords" width="32%"/>
 </p>
 
 <p align="center">
